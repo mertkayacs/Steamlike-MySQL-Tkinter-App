@@ -35,6 +35,10 @@
 
 Steamlike is a Steam-style game store built as a database course project in 2020. It is a Tkinter desktop app on top of a MySQL database, with separate pages for users, game developers and admins, plus a raw SQL console. Users buy games with credit, developers publish games and mods, and admins can ban accounts. A scanned project report in the repository describes the table design.
 
+<p align="center">
+  <a href="https://github.com/mertkayacs/Steamlike-MySQL-Tkinter-App/graphs/contributors"><img src="https://contrib.rocks/image?repo=mertkayacs/Steamlike-MySQL-Tkinter-App" alt="Avatars of the people who contributed to Steamlike"></a>
+</p>
+
 ---
 
 ## Why Steamlike
