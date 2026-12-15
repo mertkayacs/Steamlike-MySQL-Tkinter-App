@@ -41,6 +41,14 @@ Steamlike is a Steam-style game store built as a database course project in 2020
 
 ---
 
+## Sponsors
+
+Want to support us? For sponsorship inquiries: **[founders@eschatialabs.com](mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20Steamlike-MySQL-Tkinter-App)**
+
+We need your support to share this work with the world.
+
+<a href="mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20Steamlike-MySQL-Tkinter-App"><img src="https://raw.githubusercontent.com/EschatiaLabs/.github/main/assets/sponsor/your-logo-en.svg" alt="Your logo here" width="240" height="80"></a>
+
 ## Why Steamlike
 
 Each role in the app maps to a page and a set of tables.
@@ -169,3 +177,7 @@ If Steamlike is useful to you, a ⭐ helps other people find it.
 Photos behind the screenshots are credited in [docs/assets/readme/CREDITS.md](docs/assets/readme/CREDITS.md).
 
 [![views](https://hits.sh/github.com/mertkayacs/Steamlike-MySQL-Tkinter-App.svg?view=today-total&style=flat-square&label=views&color=5B2A36&labelColor=1E2A38)](https://github.com/mertkayacs/Steamlike-MySQL-Tkinter-App)
+
+---
+
+<sub>Like this project? [Become a sponsor](mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20Steamlike-MySQL-Tkinter-App) and see your company or product here.</sub>
